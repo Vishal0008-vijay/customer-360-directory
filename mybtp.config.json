@@ -1,0 +1,2091 @@
+{
+  "appName": "customer-360-directory",
+  "signIn": "mybtp",
+  "contextVars": [],
+  "entities": [
+    {
+      "key": "BusinessPartners",
+      "label": "Business Partners",
+      "apiId": "8",
+      "entitySet": "BusinessPartners",
+      "keys": [
+        "BusinessPartner"
+      ],
+      "odata": "v4",
+      "allowCreate": false,
+      "allowUpdate": false,
+      "allowDelete": false,
+      "fields": [
+        {
+          "name": "BusinessPartner",
+          "label": "Business Partner",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 10
+        },
+        {
+          "name": "Customer",
+          "label": "Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "Supplier",
+          "label": "Supplier",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "AcademicTitle",
+          "label": "Academic Title",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "AuthorizationGroup",
+          "label": "Authorization Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "BusinessPartnerCategory",
+          "label": "Business Partner Category",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "BusinessPartnerFullName",
+          "label": "Business Partner Full Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 81
+        },
+        {
+          "name": "BusinessPartnerGrouping",
+          "label": "Business Partner Grouping",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "BusinessPartnerName",
+          "label": "Business Partner Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 81
+        },
+        {
+          "name": "BusinessPartnerUUID",
+          "label": "Business Partner UUID",
+          "type": "Edm.Guid",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "CorrespondenceLanguage",
+          "label": "Correspondence Language",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CreatedByUser",
+          "label": "Created By User",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 12
+        },
+        {
+          "name": "CreationDate",
+          "label": "Creation Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "CreationTime",
+          "label": "Creation Time",
+          "type": "Edm.TimeOfDay",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "FirstName",
+          "label": "First Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "FormOfAddress",
+          "label": "Form Of Address",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "Industry",
+          "label": "Industry",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "InternationalLocationNumber1",
+          "label": "International Location Number1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 7
+        },
+        {
+          "name": "InternationalLocationNumber2",
+          "label": "International Location Number2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 5
+        },
+        {
+          "name": "IsFemale",
+          "label": "Is Female",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "IsMale",
+          "label": "Is Male",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "IsNaturalPerson",
+          "label": "Is Natural Person",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "IsSexUnknown",
+          "label": "Is Sex Unknown",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "GenderCodeName",
+          "label": "Gender Code Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "Language",
+          "label": "Language",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "LastChangeDate",
+          "label": "Last Change Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "LastChangeTime",
+          "label": "Last Change Time",
+          "type": "Edm.TimeOfDay",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "LastChangedByUser",
+          "label": "Last Changed By User",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 12
+        },
+        {
+          "name": "LastName",
+          "label": "Last Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "LegalForm",
+          "label": "Legal Form",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "OrganizationBPName1",
+          "label": "Organization BP Name1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "OrganizationBPName2",
+          "label": "Organization BP Name2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "OrganizationBPName3",
+          "label": "Organization BP Name3",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "OrganizationBPName4",
+          "label": "Organization BP Name4",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "OrganizationFoundationDate",
+          "label": "Organization Foundation Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "OrganizationLiquidationDate",
+          "label": "Organization Liquidation Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "SearchTerm1",
+          "label": "Search Term1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 20
+        },
+        {
+          "name": "SearchTerm2",
+          "label": "Search Term2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 20
+        },
+        {
+          "name": "AdditionalLastName",
+          "label": "Additional Last Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "BirthDate",
+          "label": "Birth Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "BusinessPartnerBirthDateStatus",
+          "label": "Business Partner Birth Date Status",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "BusinessPartnerBirthplaceName",
+          "label": "Business Partner Birthplace Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "BusinessPartnerDeathDate",
+          "label": "Business Partner Death Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "BusinessPartnerIsBlocked",
+          "label": "Business Partner Is Blocked",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "BusinessPartnerType",
+          "label": "Business Partner Type",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "ETag",
+          "label": "E Tag",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 26
+        },
+        {
+          "name": "GroupBusinessPartnerName1",
+          "label": "Group Business Partner Name1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "GroupBusinessPartnerName2",
+          "label": "Group Business Partner Name2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "IndependentAddressID",
+          "label": "Independent Address ID",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "InternationalLocationNumber3",
+          "label": "International Location Number3",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "MiddleName",
+          "label": "Middle Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "NameCountry",
+          "label": "Name Country",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "NameFormat",
+          "label": "Name Format",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "PersonFullName",
+          "label": "Person Full Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 80
+        },
+        {
+          "name": "PersonNumber",
+          "label": "Person Number",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "IsMarkedForArchiving",
+          "label": "Is Marked For Archiving",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "BusinessPartnerIDByExtSystem",
+          "label": "Business Partner ID By Ext System",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 20
+        },
+        {
+          "name": "BusinessPartnerPrintFormat",
+          "label": "Business Partner Print Format",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "BusinessPartnerOccupation",
+          "label": "Business Partner Occupation",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "BusPartMaritalStatus",
+          "label": "Bus Part Marital Status",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "BusPartNationality",
+          "label": "Bus Part Nationality",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "BusinessPartnerBirthName",
+          "label": "Business Partner Birth Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "BusinessPartnerSupplementName",
+          "label": "Business Partner Supplement Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "NaturalPersonEmployerName",
+          "label": "Natural Person Employer Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 35
+        },
+        {
+          "name": "LastNamePrefix",
+          "label": "Last Name Prefix",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "LastNameSecondPrefix",
+          "label": "Last Name Second Prefix",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "Initials",
+          "label": "Initials",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "BPDataControllerIsNotRequired",
+          "label": "BP Data Controller Is Not Required",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "TradingPartner",
+          "label": "Trading Partner",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 6
+        }
+      ]
+    },
+    {
+      "key": "BusinessPartnerAddresses",
+      "label": "Business Partner Addresses",
+      "apiId": "8",
+      "entitySet": "BusinessPartnerAddresses",
+      "keys": [
+        "BusinessPartner",
+        "AddressID"
+      ],
+      "odata": "v4",
+      "allowCreate": false,
+      "allowUpdate": false,
+      "allowDelete": false,
+      "fields": [
+        {
+          "name": "BusinessPartner",
+          "label": "Business Partner",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 10
+        },
+        {
+          "name": "AddressID",
+          "label": "Address ID",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 10
+        },
+        {
+          "name": "ValidityStartDate",
+          "label": "Validity Start Date",
+          "type": "Edm.DateTimeOffset",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "ValidityEndDate",
+          "label": "Validity End Date",
+          "type": "Edm.DateTimeOffset",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "AuthorizationGroup",
+          "label": "Authorization Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "AddressUUID",
+          "label": "Address UUID",
+          "type": "Edm.Guid",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "AdditionalStreetPrefixName",
+          "label": "Additional Street Prefix Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "AdditionalStreetSuffixName",
+          "label": "Additional Street Suffix Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "AddressTimeZone",
+          "label": "Address Time Zone",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 6
+        },
+        {
+          "name": "CareOfName",
+          "label": "Care Of Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "CityCode",
+          "label": "City Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 12
+        },
+        {
+          "name": "CityName",
+          "label": "City Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "CompanyPostalCode",
+          "label": "Company Postal Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "Country",
+          "label": "Country",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "County",
+          "label": "County",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "DeliveryServiceNumber",
+          "label": "Delivery Service Number",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "DeliveryServiceTypeCode",
+          "label": "Delivery Service Type Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "District",
+          "label": "District",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "FormOfAddress",
+          "label": "Form Of Address",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "FullName",
+          "label": "Full Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 80
+        },
+        {
+          "name": "HomeCityName",
+          "label": "Home City Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "HouseNumber",
+          "label": "House Number",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "HouseNumberSupplementText",
+          "label": "House Number Supplement Text",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "Language",
+          "label": "Language",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "POBox",
+          "label": "PO Box",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "POBoxDeviatingCityName",
+          "label": "PO Box Deviating City Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "POBoxDeviatingCountry",
+          "label": "PO Box Deviating Country",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "POBoxDeviatingRegion",
+          "label": "PO Box Deviating Region",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "POBoxIsWithoutNumber",
+          "label": "PO Box Is Without Number",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "POBoxLobbyName",
+          "label": "PO Box Lobby Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "POBoxPostalCode",
+          "label": "PO Box Postal Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "Person",
+          "label": "Person",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "PostalCode",
+          "label": "Postal Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "PrfrdCommMediumType",
+          "label": "Prfrd Comm Medium Type",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "Region",
+          "label": "Region",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "StreetName",
+          "label": "Street Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 60
+        },
+        {
+          "name": "StreetPrefixName",
+          "label": "Street Prefix Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "StreetSuffixName",
+          "label": "Street Suffix Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        },
+        {
+          "name": "TaxJurisdiction",
+          "label": "Tax Jurisdiction",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 15
+        },
+        {
+          "name": "TransportZone",
+          "label": "Transport Zone",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "AddressIDByExternalSystem",
+          "label": "Address ID By External System",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 20
+        },
+        {
+          "name": "CountyCode",
+          "label": "County Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 8
+        },
+        {
+          "name": "TownshipCode",
+          "label": "Township Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 8
+        },
+        {
+          "name": "TownshipName",
+          "label": "Township Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 40
+        }
+      ]
+    },
+    {
+      "key": "Customers",
+      "label": "Customers",
+      "apiId": "8",
+      "entitySet": "Customers",
+      "keys": [
+        "Customer"
+      ],
+      "odata": "v4",
+      "allowCreate": false,
+      "allowUpdate": false,
+      "allowDelete": false,
+      "fields": [
+        {
+          "name": "Customer",
+          "label": "Customer",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 10
+        },
+        {
+          "name": "AuthorizationGroup",
+          "label": "Authorization Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "BillingIsBlockedForCustomer",
+          "label": "Billing Is Blocked For Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CreatedByUser",
+          "label": "Created By User",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 12
+        },
+        {
+          "name": "CreationDate",
+          "label": "Creation Date",
+          "type": "Edm.Date",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "CustomerAccountGroup",
+          "label": "Customer Account Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "CustomerClassification",
+          "label": "Customer Classification",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CustomerFullName",
+          "label": "Customer Full Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 220
+        },
+        {
+          "name": "BPCustomerFullName",
+          "label": "BP Customer Full Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 220
+        },
+        {
+          "name": "CustomerName",
+          "label": "Customer Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 80
+        },
+        {
+          "name": "BPCustomerName",
+          "label": "BP Customer Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 81
+        },
+        {
+          "name": "DeliveryIsBlocked",
+          "label": "Delivery Is Blocked",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "FreeDefinedAttribute01",
+          "label": "Free Defined Attribute01",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "FreeDefinedAttribute02",
+          "label": "Free Defined Attribute02",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "FreeDefinedAttribute03",
+          "label": "Free Defined Attribute03",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "FreeDefinedAttribute04",
+          "label": "Free Defined Attribute04",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "FreeDefinedAttribute05",
+          "label": "Free Defined Attribute05",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "FreeDefinedAttribute06",
+          "label": "Free Defined Attribute06",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "FreeDefinedAttribute07",
+          "label": "Free Defined Attribute07",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "FreeDefinedAttribute08",
+          "label": "Free Defined Attribute08",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "FreeDefinedAttribute09",
+          "label": "Free Defined Attribute09",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "FreeDefinedAttribute10",
+          "label": "Free Defined Attribute10",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "NFPartnerIsNaturalPerson",
+          "label": "NF Partner Is Natural Person",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "OrderIsBlockedForCustomer",
+          "label": "Order Is Blocked For Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "PostingIsBlocked",
+          "label": "Posting Is Blocked",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "Supplier",
+          "label": "Supplier",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "CustomerCorporateGroup",
+          "label": "Customer Corporate Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "FiscalAddress",
+          "label": "Fiscal Address",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "Industry",
+          "label": "Industry",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "IndustryCode1",
+          "label": "Industry Code1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "IndustryCode2",
+          "label": "Industry Code2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "IndustryCode3",
+          "label": "Industry Code3",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "IndustryCode4",
+          "label": "Industry Code4",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "IndustryCode5",
+          "label": "Industry Code5",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "InternationalLocationNumber1",
+          "label": "International Location Number1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 7
+        },
+        {
+          "name": "InternationalLocationNumber2",
+          "label": "International Location Number2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 5
+        },
+        {
+          "name": "InternationalLocationNumber3",
+          "label": "International Location Number3",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "NielsenRegion",
+          "label": "Nielsen Region",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "PaymentReason",
+          "label": "Payment Reason",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "ResponsibleType",
+          "label": "Responsible Type",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "TaxNumber1",
+          "label": "Tax Number1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 16
+        },
+        {
+          "name": "TaxNumber2",
+          "label": "Tax Number2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 11
+        },
+        {
+          "name": "TaxNumber3",
+          "label": "Tax Number3",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 18
+        },
+        {
+          "name": "TaxNumber4",
+          "label": "Tax Number4",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 18
+        },
+        {
+          "name": "TaxNumber5",
+          "label": "Tax Number5",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 60
+        },
+        {
+          "name": "TaxNumberType",
+          "label": "Tax Number Type",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "VATRegistration",
+          "label": "VAT Registration",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 20
+        },
+        {
+          "name": "DeletionIndicator",
+          "label": "Deletion Indicator",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "ExpressTrainStationName",
+          "label": "Express Train Station Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 25
+        },
+        {
+          "name": "TrainStationName",
+          "label": "Train Station Name",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 25
+        },
+        {
+          "name": "CityCode",
+          "label": "City Code",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "County",
+          "label": "County",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        }
+      ]
+    },
+    {
+      "key": "CustomerSalesAreas",
+      "label": "Customer Sales Areas",
+      "apiId": "8",
+      "entitySet": "CustomerSalesAreas",
+      "keys": [
+        "Customer",
+        "SalesOrganization",
+        "DistributionChannel",
+        "Division"
+      ],
+      "odata": "v4",
+      "allowCreate": false,
+      "allowUpdate": false,
+      "allowDelete": false,
+      "fields": [
+        {
+          "name": "Customer",
+          "label": "Customer",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 10
+        },
+        {
+          "name": "SalesOrganization",
+          "label": "Sales Organization",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 4
+        },
+        {
+          "name": "DistributionChannel",
+          "label": "Distribution Channel",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 2
+        },
+        {
+          "name": "Division",
+          "label": "Division",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 2
+        },
+        {
+          "name": "AccountByCustomer",
+          "label": "Account By Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 12
+        },
+        {
+          "name": "AuthorizationGroup",
+          "label": "Authorization Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "BillingIsBlockedForCustomer",
+          "label": "Billing Is Blocked For Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CompleteDeliveryIsDefined",
+          "label": "Complete Delivery Is Defined",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "CreditControlArea",
+          "label": "Credit Control Area",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "Currency",
+          "label": "Currency",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 5
+        },
+        {
+          "name": "CustIsRlvtForSettlmtMgmt",
+          "label": "Cust Is Rlvt For Settlmt Mgmt",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "CustomerABCClassification",
+          "label": "Customer ABC Classification",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CustomerAccountAssignmentGroup",
+          "label": "Customer Account Assignment Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CustomerGroup",
+          "label": "Customer Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CustomerIsRebateRelevant",
+          "label": "Customer Is Rebate Relevant",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "CustomerPaymentTerms",
+          "label": "Customer Payment Terms",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "CustomerPriceGroup",
+          "label": "Customer Price Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CustomerPricingProcedure",
+          "label": "Customer Pricing Procedure",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "CustProdProposalProcedure",
+          "label": "Cust Prod Proposal Procedure",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "DeliveryIsBlockedForCustomer",
+          "label": "Delivery Is Blocked For Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "DeliveryPriority",
+          "label": "Delivery Priority",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "IncotermsClassification",
+          "label": "Incoterms Classification",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "IncotermsLocation2",
+          "label": "Incoterms Location2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 70
+        },
+        {
+          "name": "IncotermsVersion",
+          "label": "Incoterms Version",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "IncotermsLocation1",
+          "label": "Incoterms Location1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 70
+        },
+        {
+          "name": "IncotermsSupChnLoc1AddlUUID",
+          "label": "Incoterms Sup Chn Loc1 Addl UUID",
+          "type": "Edm.Guid",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "IncotermsSupChnLoc2AddlUUID",
+          "label": "Incoterms Sup Chn Loc2 Addl UUID",
+          "type": "Edm.Guid",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "IncotermsSupChnDvtgLocAddlUUID",
+          "label": "Incoterms Sup Chn Dvtg Loc Addl UUID",
+          "type": "Edm.Guid",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "DeletionIndicator",
+          "label": "Deletion Indicator",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "IncotermsTransferLocation",
+          "label": "Incoterms Transfer Location",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 28
+        },
+        {
+          "name": "InspSbstHasNoTimeOrQuantity",
+          "label": "Insp Sbst Has No Time Or Quantity",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "InvoiceDate",
+          "label": "Invoice Date",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "ItemOrderProbabilityInPercent",
+          "label": "Item Order Probability In Percent",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "ManualInvoiceMaintIsRelevant",
+          "label": "Manual Invoice Maint Is Relevant",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "MaxNmbrOfPartialDelivery",
+          "label": "Max Nmbr Of Partial Delivery",
+          "type": "Edm.Decimal",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "OrderCombinationIsAllowed",
+          "label": "Order Combination Is Allowed",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "OrderIsBlockedForCustomer",
+          "label": "Order Is Blocked For Customer",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "OverdelivTolrtdLmtRatioInPct",
+          "label": "Overdeliv Tolrtd Lmt Ratio In Pct",
+          "type": "Edm.Decimal",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "PartialDeliveryIsAllowed",
+          "label": "Partial Delivery Is Allowed",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 1
+        },
+        {
+          "name": "PriceListType",
+          "label": "Price List Type",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "ProductUnitGroup",
+          "label": "Product Unit Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "ProofOfDeliveryTimeValue",
+          "label": "Proof Of Delivery Time Value",
+          "type": "Edm.Decimal",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "SalesGroup",
+          "label": "Sales Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "SalesItemProposal",
+          "label": "Sales Item Proposal",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "SalesOffice",
+          "label": "Sales Office",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "ShippingCondition",
+          "label": "Shipping Condition",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "SlsDocIsRlvtForProofOfDeliv",
+          "label": "Sls Doc Is Rlvt For Proof Of Deliv",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "SlsUnlmtdOvrdelivIsAllwd",
+          "label": "Sls Unlmtd Ovrdeliv Is Allwd",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "SupplyingPlant",
+          "label": "Supplying Plant",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "SalesDistrict",
+          "label": "Sales District",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 6
+        },
+        {
+          "name": "UnderdelivTolrtdLmtRatioInPct",
+          "label": "Underdeliv Tolrtd Lmt Ratio In Pct",
+          "type": "Edm.Decimal",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "InvoiceListSchedule",
+          "label": "Invoice List Schedule",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 2
+        },
+        {
+          "name": "ExchangeRateType",
+          "label": "Exchange Rate Type",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "AdditionalCustomerGroup1",
+          "label": "Additional Customer Group1",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "AdditionalCustomerGroup2",
+          "label": "Additional Customer Group2",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "AdditionalCustomerGroup3",
+          "label": "Additional Customer Group3",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "AdditionalCustomerGroup4",
+          "label": "Additional Customer Group4",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "AdditionalCustomerGroup5",
+          "label": "Additional Customer Group5",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 3
+        },
+        {
+          "name": "PaymentGuaranteeProcedure",
+          "label": "Payment Guarantee Procedure",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        },
+        {
+          "name": "CustomerAccountGroup",
+          "label": "Customer Account Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        }
+      ]
+    },
+    {
+      "key": "CustomerSalesPartnerFunctions",
+      "label": "Customer Sales Partner Functions",
+      "apiId": "8",
+      "entitySet": "CustomerSalesPartnerFunctions",
+      "keys": [
+        "Customer",
+        "SalesOrganization",
+        "DistributionChannel",
+        "Division",
+        "PartnerCounter",
+        "PartnerFunction"
+      ],
+      "odata": "v4",
+      "allowCreate": false,
+      "allowUpdate": false,
+      "allowDelete": false,
+      "fields": [
+        {
+          "name": "Customer",
+          "label": "Customer",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 10
+        },
+        {
+          "name": "SalesOrganization",
+          "label": "Sales Organization",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 4
+        },
+        {
+          "name": "DistributionChannel",
+          "label": "Distribution Channel",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 2
+        },
+        {
+          "name": "Division",
+          "label": "Division",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 2
+        },
+        {
+          "name": "PartnerCounter",
+          "label": "Partner Counter",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 3
+        },
+        {
+          "name": "PartnerFunction",
+          "label": "Partner Function",
+          "type": "Edm.String",
+          "isKey": true,
+          "editable": false,
+          "maxLength": 2
+        },
+        {
+          "name": "BPCustomerNumber",
+          "label": "BP Customer Number",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "CustomerPartnerDescription",
+          "label": "Customer Partner Description",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 30
+        },
+        {
+          "name": "DefaultPartner",
+          "label": "Default Partner",
+          "type": "Edm.Boolean",
+          "isKey": false,
+          "editable": true
+        },
+        {
+          "name": "Supplier",
+          "label": "Supplier",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "PersonnelNumber",
+          "label": "Personnel Number",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 8
+        },
+        {
+          "name": "ContactPerson",
+          "label": "Contact Person",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "AddressID",
+          "label": "Address ID",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 10
+        },
+        {
+          "name": "AuthorizationGroup",
+          "label": "Authorization Group",
+          "type": "Edm.String",
+          "isKey": false,
+          "editable": true,
+          "maxLength": 4
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "screenId": "scr_fa6de2457404",
+      "entityKey": "BusinessPartners",
+      "params": [],
+      "filters": [],
+      "select": [
+        "BusinessPartner",
+        "BusinessPartnerFullName",
+        "BusinessPartnerCategory",
+        "CreationDate",
+        "BusinessPartnerIsBlocked"
+      ],
+      "top": 50
+    },
+    {
+      "screenId": "scr_a313a4b2aa1e",
+      "entityKey": "BusinessPartnerAddresses",
+      "params": [
+        "BusinessPartner"
+      ],
+      "filters": [
+        {
+          "id": "flt_70e0b746de76",
+          "field": "BusinessPartner",
+          "value": {
+            "kind": "param",
+            "name": "BusinessPartner"
+          },
+          "operator": "eq"
+        }
+      ],
+      "select": [
+        "BusinessPartner",
+        "AddressID",
+        "StreetName",
+        "CityName",
+        "PostalCode",
+        "Region",
+        "Country"
+      ],
+      "top": 50
+    },
+    {
+      "screenId": "scr_71da565b4914",
+      "entityKey": "Customers",
+      "params": [],
+      "filters": [],
+      "select": [
+        "Customer",
+        "CustomerName",
+        "CustomerAccountGroup",
+        "CreationDate",
+        "PostingIsBlocked"
+      ],
+      "top": 50
+    },
+    {
+      "screenId": "scr_ec460456ad7e",
+      "entityKey": "CustomerSalesAreas",
+      "params": [
+        "Customer"
+      ],
+      "filters": [
+        {
+          "id": "flt_dc48dfa5d2b8",
+          "field": "Customer",
+          "value": {
+            "kind": "param",
+            "name": "Customer"
+          },
+          "operator": "eq"
+        }
+      ],
+      "select": [
+        "Customer",
+        "SalesOrganization",
+        "DistributionChannel",
+        "Division",
+        "Currency",
+        "CustomerPaymentTerms",
+        "IncotermsClassification",
+        "SupplyingPlant"
+      ],
+      "top": 50
+    },
+    {
+      "screenId": "scr_efa41091b407",
+      "entityKey": "CustomerSalesPartnerFunctions",
+      "params": [
+        "Customer"
+      ],
+      "filters": [
+        {
+          "id": "flt_7af11ed15c54",
+          "field": "Customer",
+          "value": {
+            "kind": "param",
+            "name": "Customer"
+          },
+          "operator": "eq"
+        }
+      ],
+      "select": [
+        "Customer",
+        "SalesOrganization",
+        "DistributionChannel",
+        "Division",
+        "PartnerCounter",
+        "PartnerFunction",
+        "BPCustomerNumber",
+        "DefaultPartner"
+      ],
+      "top": 50
+    }
+  ],
+  "actions": [],
+  "charts": [
+    {
+      "id": "cmp_e01dab9ce656",
+      "screenId": "scr_fa6de2457404",
+      "groupBy": "BusinessPartnerCategory",
+      "measure": ""
+    }
+  ],
+  "panels": [],
+  "processes": []
+}
